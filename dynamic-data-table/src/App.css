@@ -1,0 +1,292 @@
+/* --- DataTable Responsive & Modern UI Enhancements --- */
+body {
+  background: #181818;
+  color: #fff;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  text-align: center;
+  background: #181818;
+  min-height: 100vh;
+}
+
+.App {
+  width: 100%;
+}
+
+.features-search-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 24px;
+}
+
+.responsive-table-container {
+  width: 100%;
+  overflow-x: auto;
+  margin-left: 260px;
+}
+
+.responsive-table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  background: #222;
+  color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+}
+
+.responsive-table th, .responsive-table td {
+  padding: 12px 8px;
+  text-align: left;
+  border-bottom: 1px solid #333;
+}
+
+.responsive-table th {
+  background: #181818;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+}
+
+.responsive-table tr:last-child td {
+  border-bottom: none;
+}
+
+.responsive-table tr:hover {
+  background: #23272f;
+  transition: background 0.2s;
+}
+
+/* Button styles for actions */
+.responsive-table button {
+  margin-right: 8px;
+  padding: 4px 12px;
+  border-radius: 4px;
+  border: 1px solid #888;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background 0.2s, color 0.2s;
+}
+.responsive-table button:last-child {
+  margin-right: 0;
+}
+.responsive-table button:hover {
+  background: #444;
+}
+
+/* Status color */
+.responsive-table .status-active {
+  color: #4caf50;
+  font-weight: 600;
+}
+.responsive-table .status-inactive {
+  color: #e57373;
+  font-weight: 600;
+}
+
+/* Search bar styling */
+input[type="text"] {
+  width: 100%;
+  max-width: 320px;
+  height: 36px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #444;
+  padding: 0 12px;
+  background: #23272f;
+  color: #fff;
+  margin-left: auto;
+  margin-right: 0;
+  outline: none;
+  transition: border 0.2s;
+}
+input[type="text"]:focus {
+  border: 1.5px solid #4caf50;
+}
+
+/* Features menu and dropdowns */
+.features-menu {
+  background: #222;
+  color: #fff;
+  border: 1px solid #444;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  padding: 8px;
+  min-width: 220px;
+  z-index: 20;
+}
+.features-menu select, .features-menu button {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #444;
+  background: #23272f;
+  color: #fff;
+}
+.features-menu select:focus {
+  border: 1.5px solid #4caf50;
+}
+
+/* Pagination styles */
+.pagination {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+.pagination button {
+  padding: 4px 12px;
+  border-radius: 4px;
+  border: 1px solid #888;
+  background: #222;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s, color 0.2s;
+}
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1000px) {
+  .responsive-table {
+    min-width: 400px;
+    font-size: 0.95rem;
+  }
+  .responsive-table th, .responsive-table td {
+    padding: 8px 4px;
+  }
+}
+
+@media (max-width: 700px) {
+  .responsive-table {
+    min-width: 320px;
+    font-size: 0.9rem;
+  }
+  .responsive-table th, .responsive-table td {
+    padding: 6px 2px;
+  }
+  .features-search-row {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 12px !important;
+  }
+  .responsive-table-container {
+    margin-left: 0 !important;
+  }
+}
+
+/* Hide scroll bar but allow scroll */
+.responsive-table-container::-webkit-scrollbar {
+  height: 6px;
+  background: #222;
+}
+.responsive-table-container::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 3px;
+}
+/* Responsive Table Styles */
+.responsive-table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.responsive-table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  background: #181818;
+  color: #fff;
+}
+
+.responsive-table th, .responsive-table td {
+  padding: 8px;
+  text-align: left;
+}
+
+@media (max-width: 800px) {
+  .responsive-table {
+    min-width: 400px;
+    font-size: 14px;
+  }
+  .responsive-table th, .responsive-table td {
+    padding: 6px;
+  }
+}
+
+@media (max-width: 600px) {
+  .responsive-table {
+    min-width: 320px;
+    font-size: 12px;
+  }
+  .responsive-table th, .responsive-table td {
+    padding: 4px;
+  }
+  /* Stack controls vertically on mobile */
+  .features-search-row {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 12px !important;
+  }
+  .responsive-table-container {
+    margin-left: 0 !important;
+  }
+}
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
